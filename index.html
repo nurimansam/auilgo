@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<title>DAILY FOOD | Күн сайын жаңа тағам</title>
+<meta name="claude:search" content="DAILY FOOD мейрамханасының қазақ тіліндегі сайты: бургер, пицца, суши, салат, негізгі тағамдар, тәттілер мен сусындар мәзірі. Себетке тағам қосып, тапсырысты WhatsApp арқылы жіберуге болады. Қара, ақ және қызғылт сары түсті, анимациясы бар заманауи дизайн.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ff6a00;--o2:#ffa44d;--k:#0c0c0c;--k2:#1a1a1a;--w:#fff;--g:#f4f3f1;--t:#a0a0a0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--k);color:var(--w);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:Unbounded,Impact,sans-serif;margin:0;line-height:1.15}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;position:relative}
+section{padding:90px 0}
+.btn{display:inline-block;border:2px solid var(--o);background:var(--o);color:#fff;padding:14px 30px;border-radius:50px;font-weight:700;cursor:pointer;transition:.3s;text-align:center}
+.btn:hover{background:transparent;color:var(--o);transform:translateY(-3px);box-shadow:0 10px 30px #ff6a0055}
+.btn:active{transform:scale(.96)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost:hover{border-color:var(--o);color:var(--o)}
+.sub{color:var(--t);max-width:540px}
+.light{background:var(--w);color:var(--k)}
+.light .sub{color:#666}
+.title{font-size:clamp(1.6rem,4.2vw,2.7rem);margin-bottom:14px}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--o),var(--o2));z-index:90}
+/* splash */
+.splash{position:fixed;inset:0;background:#000;z-index:100;display:grid;place-items:center;animation:spl 2.2s forwards}
+.splash div{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(1.6rem,7vw,3rem);animation:pls 1s ease-in-out infinite alternate}
+.splash b{color:var(--o)}
+@keyframes spl{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes pls{to{transform:scale(1.12);letter-spacing:3px}}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:.4s}
+header.s{background:rgba(12,12,12,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 #ffffff14}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:1px}
+.logo b{color:var(--o)}
+.links{display:flex;gap:28px;align-items:center}
+.links a{font-size:.95rem;opacity:.85;position:relative;transition:.2s}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--o);transition:.3s}
+.links a:hover::after,.links a.on::after{width:100%}
+.links a:hover,.links a.on{color:var(--o);opacity:1}
+.cartbtn{background:var(--o);border:0;border-radius:50px;padding:9px 18px;cursor:pointer;font-weight:700;transition:.3s}
+.cartbtn:hover{transform:scale(1.06)}
+.cartbtn span{background:#fff;color:var(--o);border-radius:50%;padding:1px 8px;margin-left:6px;font-size:.8rem;display:inline-block}
+.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.7) rotate(12deg)}}
+.burger{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:#070707;padding:110px 0 70px}
+.bl{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none}
+.b1{width:520px;height:520px;background:#ff6a00;top:-140px;right:-100px;animation:dr1 14s ease-in-out infinite alternate}
+.b2{width:420px;height:420px;background:#ff3d00;bottom:-160px;left:-120px;animation:dr2 17s ease-in-out infinite alternate}
+.b3{width:320px;height:320px;background:#ffb347;top:35%;left:40%;opacity:.28;animation:dr1 11s ease-in-out infinite alternate-reverse}
+@keyframes dr1{to{transform:translate(-120px,100px) scale(1.25)}}
+@keyframes dr2{to{transform:translate(140px,-90px) scale(1.2)}}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 75%);animation:gm 12s linear infinite}
+@keyframes gm{to{background-position:56px 56px}}
+.fl{position:absolute;bottom:-60px;opacity:0;animation:rise linear infinite;pointer-events:none}
+@keyframes rise{10%{opacity:.35}90%{opacity:.25}100%{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.tt{font-size:clamp(2.7rem,8.4vw,6.2rem);font-weight:800;letter-spacing:1px;line-height:1}
+.tt .wd{display:block;white-space:nowrap}
+.tt i{display:inline-block;font-style:normal;opacity:0;animation:drop .9s cubic-bezier(.2,.9,.3,1.3) calc(1.5s + var(--i)*.08s) forwards,glow 3.2s ease-in-out calc(3.2s + var(--i)*.16s) infinite}
+.tt .f i{color:var(--o)}
+.tt .f i{--c:#fff}
+@keyframes drop{from{opacity:0;transform:translateY(-70px) rotateX(90deg) scale(.6);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes glow{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 28px #ff6a00cc,0 0 60px #ff6a0066;transform:translateY(-6px)}}
+.hero h2{font-size:clamp(1.2rem,3vw,1.9rem);margin:26px 0 10px;animation:up 1s 2.6s both}
+.hero p{font-size:1.1rem;color:#d4d4d4;margin:0 0 32px;animation:up 1s 2.8s both}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap;animation:up 1s 3s both}
+.plate{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:auto;animation:up 1.2s 2s both}
+.plate::before{content:"";position:absolute;inset:3%;border-radius:50%;border:2px dashed var(--o);animation:spin 36s linear infinite}
+.plate::after{content:"";position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb066,var(--o) 55%,#b84400);box-shadow:0 0 0 0 #ff6a0099,0 30px 80px #ff6a0066;animation:ring 2.6s infinite}
+.plate i{position:absolute;font-style:normal;z-index:2;filter:drop-shadow(0 12px 14px #000a);animation:float 5s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(36px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-18px) rotate(6deg)}}
+@keyframes ring{70%{box-shadow:0 0 0 38px #ff6a0000,0 30px 80px #ff6a0066}100%{box-shadow:0 0 0 0 #ff6a0000,0 30px 80px #ff6a0066}}
+.scroll{position:absolute;bottom:22px;left:50%;width:26px;height:42px;border:2px solid #fff6;border-radius:20px;transform:translateX(-50%)}
+.scroll::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:8px;margin-left:-2px;background:var(--o);border-radius:4px;animation:sc 1.6s infinite}
+@keyframes sc{to{transform:translateY(14px);opacity:0}}
+/* marquee */
+.mq{background:var(--o);overflow:hidden;padding:14px 0;white-space:nowrap;transform:rotate(-1.2deg);margin:-20px -10px 0;position:relative;z-index:3}
+.mt{display:inline-block;animation:mqa 26s linear infinite;font-family:Unbounded,sans-serif;font-weight:800;font-size:1.05rem}
+@keyframes mqa{to{transform:translateX(-50%)}}
+/* menu */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 36px}
+.chip{border:1.5px solid #00000025;background:transparent;color:var(--k);padding:9px 20px;border-radius:50px;cursor:pointer;font-weight:600;transition:.25s}
+.chip:hover{border-color:var(--o);color:var(--o);transform:translateY(-2px)}
+.chip.on{background:var(--k);color:#fff;border-color:var(--k)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.card{background:var(--k);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease-out,box-shadow .35s;animation:pop .6s both}
+.card:hover{box-shadow:0 26px 54px #0005}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.92)}}
+.ph{height:190px;display:grid;place-items:center;font-size:5.2rem;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 40%,#ff6a0066,#1a1a1a 75%)}
+.ph::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffff22,transparent);transform:skewX(-20deg);transition:.8s}
+.card:hover .ph::after{left:130%}
+.ph span{transition:.5s;filter:drop-shadow(0 12px 12px #000a);animation:float 6s ease-in-out infinite}
+.card:hover .ph span{transform:scale(1.2) rotate(-8deg)}
+.cat{position:absolute;top:12px;left:12px;background:#000a;font-size:.72rem;padding:3px 11px;border-radius:20px;font-style:normal;z-index:1}
+.cb{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:1rem}
+.cb p{margin:0;color:var(--t);font-size:.9rem;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.price{font-size:1.15rem;font-weight:700;color:var(--o)}
+.add{background:var(--o);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.5rem;cursor:pointer;transition:.3s}
+.add:hover{transform:rotate(90deg) scale(1.15)}
+.add:active{transform:scale(.8)}
+/* about */
+.about{background:radial-gradient(circle at 10% 20%,#ff6a0026,transparent 45%),var(--k)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat{background:var(--k2);border-radius:18px;padding:26px 20px;border-left:4px solid var(--o);transition:.35s}
+.stat:hover{transform:translateY(-6px) scale(1.03);background:#222}
+.stat h3{font-size:.95rem;color:var(--o);margin-bottom:8px}
+.stat p{margin:0;color:var(--t);font-size:.88rem}
+/* order */
+.order .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+form,.sum{background:var(--g);border-radius:24px;padding:30px}
+label{display:block;font-weight:700;font-size:.88rem;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:12px;background:#fff;color:var(--k);outline:none;transition:.25s}
+input:focus,select:focus,textarea:focus{border-color:var(--o);box-shadow:0 0 0 4px #ff6a0022;transform:translateY(-2px)}
+.two{display:grid;grid-template-columns:1fr 84px auto;gap:10px;align-items:end}
+.two .btn{padding:13px 20px}
+.li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #0001;animation:up .4s both}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--k);background:none;cursor:pointer;color:var(--k);transition:.2s}
+.qty button:hover{background:var(--o);border-color:var(--o);color:#fff;transform:scale(1.15)}
+.tot{display:flex;justify-content:space-between;font-size:1.2rem;font-weight:800;margin:18px 0}
+.msg{margin-top:14px;padding:14px;border-radius:12px;font-size:.92rem;display:none}
+.msg.ok{display:block;background:#e8f8ec;color:#14532d;animation:up .4s}
+.msg.err{display:block;background:#fde8e8;color:#7f1d1d;animation:shk .4s}
+@keyframes shk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.msg a{text-decoration:underline;font-weight:700}
+.empty{color:#888;text-align:center;padding:24px 0}
+/* contact */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:34px}
+.ct{background:var(--k2);border-radius:18px;padding:24px;transition:.35s;display:block}
+.ct:hover{background:var(--o);transform:translateY(-6px) rotate(-1deg)}
+.ct b{display:block;font-family:Unbounded,sans-serif;font-size:1.1rem;margin-bottom:8px}
+.ct small{color:var(--t)}.ct:hover small{color:#fff}
+.map{margin-top:24px;border-radius:24px;min-height:240px;display:grid;place-items:center;text-align:center;padding:30px;background:repeating-linear-gradient(45deg,#141414,#141414 18px,#1b1b1b 18px,#1b1b1b 36px);border:1px solid #ffffff18}
+.pin{font-size:3rem;display:inline-block;animation:pin 1.4s ease-in-out infinite}
+@keyframes pin{50%{transform:translateY(-14px)}}
+footer{background:#000;padding:50px 0 30px;text-align:center;border-top:1px solid #ffffff14}
+footer nav{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+footer nav a{color:var(--t);transition:.2s}footer nav a:hover{color:var(--o)}
+footer small{color:#777}
+/* drawer */
+.ov{position:fixed;inset:0;background:#000a;opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;color:var(--k);z-index:70;transform:translateX(100%);transition:.45s cubic-bezier(.7,0,.2,1);padding:24px;padding-top:calc(24px + env(safe-area-inset-top,0px));display:flex;flex-direction:column}
+.dr.on{transform:none}
+.dr .items{flex:1;overflow:auto}
+.dh{display:flex;justify-content:space-between;align-items:center}
+.x{background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--k);transition:.3s}.x:hover{transform:rotate(90deg)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140px);background:var(--o);color:#fff;padding:12px 24px;border-radius:50px;z-index:80;transition:.45s cubic-bezier(.3,1.5,.5,1);font-weight:700;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+.links{position:fixed;top:68px;left:0;right:0;flex-direction:column;background:#0c0c0cf5;padding:26px;gap:20px;transform:translateY(-130%);transition:.4s;z-index:-1}
+.links.on{transform:none}
+.burger{display:block}
+.hero .wrap,.about .wrap,.order .wrap{grid-template-columns:1fr}
+.plate{max-width:300px}
+section{padding:64px 0}
+.two{grid-template-columns:1fr 80px}.two .btn{grid-column:1/-1}
+.scroll{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<div class="splash"><div>DAILY <b>FOOD</b></div></div>
+<header id="hd"><div class="wrap nav">
+<a href="#home" class="logo">DAILY <b>FOOD</b></a>
+<nav class="links" id="lk">
+<a href="#home">Басты бет</a><a href="#menu">Мәзір</a><a href="#about">Біз туралы</a><a href="#order">Тапсырыс</a><a href="#contact">Байланыс</a>
+</nav>
+<div style="display:flex;gap:12px;align-items:center">
+<button class="cartbtn" id="cb" aria-label="Себетті ашу">Себет<span id="cn">0</span></button>
+<button class="burger" id="bg" aria-label="Мәзір">☰</button>
+</div></div></header>
+
+<section class="hero" id="home">
+<div class="bl b1"></div><div class="bl b2"></div><div class="bl b3"></div><div class="gridbg"></div><div id="fl"></div>
+<div class="wrap">
+<div>
+<h1 class="tt" id="tt" aria-label="DAILY FOOD">DAILY FOOD</h1>
+<h2>Күн сайын жаңа тағам!</h2>
+<p>Сіз үшін жаңа піскен дәмді тағамдар.</p>
+<div class="btns"><a href="#menu" class="btn">Мәзірді көру</a><a href="#order" class="btn ghost">Тапсырыс беру</a></div>
+</div>
+<div class="plate" aria-hidden="true">
+<i style="font-size:6rem;top:28%;left:30%">🍔</i>
+<i style="font-size:3.4rem;top:6%;left:55%;animation-delay:-1s">🍕</i>
+<i style="font-size:3.2rem;bottom:8%;left:12%;animation-delay:-2s">🍣</i>
+<i style="font-size:3rem;top:12%;left:6%;animation-delay:-3s">🥗</i>
+<i style="font-size:3.2rem;bottom:10%;right:10%;animation-delay:-4s">🍰</i>
+</div></div>
+<div class="scroll"></div>
+</section>
+<div class="mq"><div class="mt" id="mt"></div></div>
+
+<section class="light" id="menu"><div class="wrap">
+<h2 class="title rv">Біздің мәзір</h2>
+<p class="sub rv">Күн сайын таңертең келетін өнімдерден тапсырыс бойынша дайындалады. Санатты таңдаңыз немесе барлығын қараңыз.</p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+<div class="rv">
+<h2 class="title">Жаңа дайындалған, ілтипатпен ұсынылған</h2>
+<p class="sub">DAILY FOOD «ештеңе мұздатқышта күтпейді» деген қарапайым ережеден басталды. Біздің ас үй өнімдерді, балық пен етті күн сайын таңертең алады, нан мен қамырды өзінде пісіреді және әр тағамды тапсырыс бергенде ғана дайындайды.</p>
+<p class="sub">Түскі асқа да, отбасылық кешкі асқа да қызметіміз жылдам, мейірімді және тұрақты: мейрамханада да, есігіңіздің алдында да.</p>
+</div>
+<div class="stats rv">
+<div class="stat"><h3>Сапалы ингредиенттер</h3><p>Сенімді жергілікті жеткізушілерден.</p></div>
+<div class="stat"><h3>Жаңа тағамдар</h3><p>Күн сайын дайындалады, қайта қыздырылмайды.</p></div>
+<div class="stat"><h3>Тамаша қызмет</h3><p>Ілтипатты, жылы және уақытылы.</p></div>
+<div class="stat"><h3>Жылдам жеткізу</h3><p>Ыстық тағам, жақсылап оралған.</p></div>
+</div></div></section>
+
+<section class="light order" id="order"><div class="wrap">
+<form id="f" novalidate>
+<h2 class="title">Онлайн тапсырыс</h2>
+<label for="nm">Атыңыз</label><input id="nm" autocomplete="name" placeholder="Толық аты-жөніңіз">
+<label for="ph">Телефон нөмірі</label><input id="ph" type="tel" autocomplete="tel" placeholder="+7 777 123 45 67">
+<label for="fs">Тағам таңдау</label>
+<div class="two"><select id="fs"></select><input id="fq" type="number" min="1" max="20" value="1" aria-label="Саны"><button type="button" class="btn" id="fa">Қосу</button></div>
+<label for="ad">Жеткізу мекенжайы</label><textarea id="ad" rows="3" placeholder="Көше, үй, пәтер"></textarea>
+<div class="msg" id="msg"></div>
+<button class="btn" style="width:100%;margin-top:18px">WhatsApp арқылы растау</button>
+</form>
+<div class="sum"><h3 style="margin-bottom:10px;font-size:1.1rem">Тапсырысыңыз</h3><div id="ol"></div><div class="tot"><span>Жиыны</span><span id="ot">0 ₸</span></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="title rv">Бізді табыңыз</h2>
+<p class="sub rv">Қоңырау шалыңыз, жазыңыз немесе келіңіз. Күн сайын 11:00 – 23:00 жұмыс істейміз.</p>
+<div class="cgrid rv">
+<a class="ct" href="tel:+77771234567"><b>Телефон</b>+7 777 123 45 67<br><small>Қоңырау шалу үшін басыңыз</small></a>
+<a class="ct" href="https://wa.me/77771234567" target="_blank" rel="noopener"><b>WhatsApp</b>+7 777 123 45 67<br><small>Бізге жазыңыз</small></a>
+<a class="ct" href="https://instagram.com/dailyfood" target="_blank" rel="noopener"><b>Instagram</b>@dailyfood<br><small>Күнделікті ұсыныстар</small></a>
+<a class="ct" href="https://www.google.com/maps/search/?api=1&query=Алматы+Абай+даңғылы+123" target="_blank" rel="noopener"><b>Мекенжай</b>Алматы, Абай даңғылы 123<br><small>Google Maps-та ашу</small></a>
+</div>
+<div class="map rv"><div><div class="pin">📍</div><h3 style="font-size:1.2rem">DAILY FOOD</h3><p class="sub" style="margin:8px auto 18px">Алматы, Абай даңғылы 123</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Алматы+Абай+даңғылы+123">Google Maps-ты ашу</a></div></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="logo">DAILY <b>FOOD</b></div>
+<nav><a href="#home">Басты бет</a><a href="#menu">Мәзір</a><a href="#about">Біз туралы</a><a href="#order">Тапсырыс</a><a href="#contact">Байланыс</a></nav>
+<small>© 2026 DAILY FOOD. Күн сайын жаңа тағам.</small>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-label="Себет">
+<div class="dh"><h3 style="font-size:1.1rem">Себет</h3><button class="x" id="cx" aria-label="Жабу">×</button></div>
+<div class="items" id="ci"></div>
+<div class="tot"><span>Жиыны</span><span id="ct">0 ₸</span></div>
+<a href="#order" class="btn" id="go">Тапсырыс беру</a>
+</aside>
+<div class="toast" id="ts"></div>
+
+<script>
+var WA="77771234567";
+var M={"Бургерлер":[["🍔","Классикалық Смэш","Қос сиыр еті котлеті, чеддер, тұздалған қияр және үй соусы.",3200],["🍔","Түтінді BBQ","Сиыр еті, қытырлақ пияз, бекон және түтінді BBQ соусы.",3800],["🍔","Қытырлақ тауық","Айранға малынған тауық, қырыққабат салаты және ащы майонез.",3400]],
+"Пицца":[["🍕","Маргарита","Қызанақ, моцарелла және жаңа райхан.",3900],["🍕","Пепперони","Тас пеште пісірілген, ащы пепперони және бал.",4500],["🍕","Төрт ірімшік","Моцарелла, горгонзола, пармезан және фонтина.",4900]],
+"Суши":[["🍣","Лосось нигири","Қолмен жасалған жаңа лососьтің сегіз данасы.",4200],["🍱","Дракон ролл","Креветка темпурасы, авокадо және унаги соусы.",5200],["🍣","Сашими сеті","Тунец, лосось және ақ балық, аспазшы таңдауы.",6500]],
+"Салаттар":[["🥗","Цезарь","Ромэн салаты, пармезан, гренки және кілегейлі соус.",2900],["🥗","Грек салаты","Қызанақ, қияр, зәйтүн және фета, орегано қосылған.",2700],["🥗","Көкөніс боулы","Киноа, қуырылған көкөніс, авокадо және лимон-тахини.",3600]],
+"Негізгі тағамдар":[["🥩","Рибай стейк","300 г грильде пісірілген рибай, шөпті май және картоп фри.",9800],["🍝","Трюфельді паста","Жаңа тальятелле, саңырауқұлақ және трюфель кілегейі.",5800],["🍗","Қақталған тауық","Жарты тауық, сарымсақты картоп және өз шырыны.",5500]],
+"Тәттілер":[["🍰","Чизкейк","Нью-Йорк үлгісіндегі нәзік чизкейк, жидек тұздығымен.",2600],["🍫","Лава торт","Ортасы балқыған ыстық шоколад торты.",2900],["🍨","Джелато үштігі","Үш шарик: ваниль, фисташка және шоколад.",2400]],
+"Сусындар":[["🍋","Лимонад","Тапсырыс бойынша сығылған, жалбыз қосылған.",1400],["🥤","Манго смузи","Пісген манго, йогурт және бал.",1900],["☕","Флэт уайт","Қос эспрессо және жібектей көпіршітілген сүт.",1500]]};
+var ALL="Барлығы",P=[],cart={},cur=ALL,last=0,$=function(i){return document.getElementById(i)};
+Object.keys(M).forEach(function(c){M[c].forEach(function(x){P.push({id:P.length,c:c,e:x[0],n:x[1],d:x[2],p:x[3]})})});
+var $m=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" ₸"};
+function toast(t){var e=$("ts");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("on")},1900)}
+/* hero title letters */
+(function(){var i=0;$("tt").innerHTML=["DAILY","FOOD"].map(function(w,k){return '<span class="wd'+(k?' f':'')+'" aria-hidden="true">'+w.split("").map(function(c){return '<i style="--i:'+(i++)+'">'+c+'</i>'}).join("")+'</span>'}).join("")})();
+/* floating emoji + marquee */
+(function(){var e=["🍔","🍕","🍣","🥗","🍰","🍋","🍟","🌶️"],h="";for(var i=0;i<14;i++)h+='<span class="fl" style="left:'+(i*7.3%96)+'%;font-size:'+(18+i*3%22)+'px;animation-duration:'+(11+i*5%9)+'s;animation-delay:-'+(i*2.3%12)+'s">'+e[i%8]+'</span>';$("fl").innerHTML=h;
+var t="";for(var j=0;j<12;j++)t+="DAILY FOOD ✦ Жаңа ✦ Дәмді ✦ Күн сайын ✦ ";$("mt").textContent=t})();
+function chips(){$("chips").innerHTML=[ALL].concat(Object.keys(M)).map(function(c){return '<button class="chip'+(c===cur?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join("")}
+function grid(){$("grid").innerHTML=P.filter(function(x){return cur===ALL||x.c===cur}).map(function(x,i){return '<article class="card" style="animation-delay:'+i*.06+'s"><div class="ph"><span>'+x.e+'</span><em class="cat">'+x.c+'</em></div><div class="cb"><h3>'+x.n+'</h3><p>'+x.d+'</p><div class="row"><span class="price">'+$m(x.p)+'</span><button class="add" data-id="'+x.id+'" aria-label="'+x.n+' себетке қосу">+</button></div></div></article>'}).join("")}
+$("chips").onclick=function(e){var c=e.target.dataset.c;if(c){cur=c;chips();grid()}};
+$("grid").onclick=function(e){var i=e.target.dataset.id;if(i!=null){add(+i,1);toast(P[i].n+" себетке қосылды")}};
+$("grid").onmousemove=function(e){var c=e.target.closest(".card");if(!c)return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="perspective(700px) rotateY("+x*9+"deg) rotateX("+-y*9+"deg) translateY(-8px)"};
+$("grid").onmouseout=function(e){var c=e.target.closest(".card");if(c)c.style.transform=""};
+$("fs").innerHTML=P.map(function(x){return '<option value="'+x.id+'">'+x.n+' ('+$m(x.p)+')</option>'}).join("");
+function add(id,q){cart[id]=(cart[id]||0)+q;if(cart[id]<=0)delete cart[id];draw()}
+function draw(){var ids=Object.keys(cart),t=0,n=0;
+var h=ids.map(function(i){var x=P[i],q=cart[i];t+=x.p*q;n+=q;return '<div class="li"><div><b>'+x.e+' '+x.n+'</b><br><small style="color:#888">'+$m(x.p)+'</small></div><div class="qty"><button data-m="'+i+'" aria-label="Азайту">−</button><span>'+q+'</span><button data-p="'+i+'" aria-label="Көбейту">+</button></div></div>'}).join("")||'<div class="empty">Себетіңіз бос. Мәзірден бірдеңе қосыңыз.</div>';
+$("ci").innerHTML=h;$("ol").innerHTML=h;$("ct").textContent=$("ot").textContent=$m(t);$("cn").textContent=n;
+if(n>last){var b=$("cn");b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump")}last=n}
+function qty(e){var m=e.target.dataset.m,p=e.target.dataset.p;if(m!=null)add(+m,-1);if(p!=null)add(+p,1)}
+$("ci").onclick=qty;$("ol").onclick=qty;
+$("fa").onclick=function(){var q=Math.max(1,Math.min(20,parseInt($("fq").value)||1));add(+$("fs").value,q);toast("Тапсырысқа қосылды");$("fq").value=1};
+function drawer(o){$("dr").classList.toggle("on",o);$("ov").classList.toggle("on",o)}
+$("cb").onclick=function(){drawer(true)};$("cx").onclick=$("ov").onclick=$("go").onclick=function(){drawer(false)};
+$("bg").onclick=function(){$("lk").classList.toggle("on")};
+$("lk").onclick=function(){$("lk").classList.remove("on")};
+$("f").onsubmit=function(e){e.preventDefault();var m=$("msg"),ids=Object.keys(cart);
+var nm=$("nm").value.trim(),ph=$("ph").value.trim(),ad=$("ad").value.trim();
+function err(t){m.className="msg";void m.offsetWidth;m.className="msg err";m.textContent=t}
+if(!nm)return err("Атыңызды енгізіңіз.");
+if(ph.replace(/\D/g,"").length<7)return err("Дұрыс телефон нөмірін енгізіңіз.");
+if(!ids.length)return err("Тапсырысқа кемінде бір тағам қосыңыз.");
+if(!ad)return err("Жеткізу мекенжайын енгізіңіз.");
+var t=0,l=ids.map(function(i){var x=P[i],q=cart[i];t+=x.p*q;return "• "+q+" x "+x.n+" ("+$m(x.p*q)+")"}).join("\n");
+var txt="DAILY FOOD: жаңа тапсырыс\n\nАты: "+nm+"\nТелефон: "+ph+"\nМекенжай: "+ad+"\n\n"+l+"\n\nЖиыны: "+$m(t);
+var url="https://wa.me/"+WA+"?text="+encodeURIComponent(txt);
+m.className="msg ok";m.innerHTML='Тапсырыс дайын. WhatsApp ашылмаса, <a href="'+url+'" target="_blank" rel="noopener">осы жерді басыңыз</a>.';
+window.open(url,"_blank")};
+var secs=[].slice.call(document.querySelectorAll("section[id]")),ls=[].slice.call(document.querySelectorAll(".links a"));
+addEventListener("scroll",function(){$("hd").classList.toggle("s",scrollY>40);var d=document.documentElement;$("pg").style.width=(scrollY/(d.scrollHeight-innerHeight)*100)+"%";var y=scrollY+120,c="home";secs.forEach(function(s){if(s.offsetTop<=y)c=s.id});ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+c)})},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+chips();grid();draw();
+</script>
+</body>
+</html>
